@@ -1,10 +1,9 @@
 Software Developer — Metro Manila, Philippines  
 Personal website: https://aldrinjariel.dev
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=aldrsze&theme=0)](https://git-wrapped.com/profiles/aldrsze)
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=aldrsze&theme=1)](https://git-wrapped.com/profiles/aldrsze?theme=1)
 
 I am currently a sophomore software developer working on full-stack web applications and software systems. My focus is on practical software, clean architecture, and local-first computing.
-
 
 ---
 
