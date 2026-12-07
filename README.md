@@ -10,5 +10,4 @@ I am currently a sophomore software developer working on full-stack web applicat
 ## Links & Contact
 
 - Facebook: [https://www.facebook.com/Aldrinxzz](https://www.facebook.com/Aldrinxzz)
-- GitHub: [https://github.com/aldrsze](https://github.com/aldrsze)
 - LinkedIn: [https://www.linkedin.com/in/jariel-aldrin-miguel-a-786771411](https://www.linkedin.com/in/jariel-aldrin-miguel-a-786771411)
